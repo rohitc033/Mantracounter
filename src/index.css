@@ -1,0 +1,67 @@
+.prac-container {
+  width: 320px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 20px;
+
+  background: linear-gradient(135deg, #ffcc80, #ffb74d, #ffa726, #ff9800);
+  background-size: 300% 300%;
+  animation: bgMove 6s ease infinite;
+
+  box-shadow: 0 10px 28px rgba(255, 152, 0, 0.4);
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+@keyframes bgMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.prac-container:hover {
+  transform: translateY(-6px);
+}
+
+.prac-container h1 {
+  font-size: 55px;
+  margin-bottom: 25px;
+  color: #4e342e;
+  font-weight: bold;
+  text-shadow: 0px 3px 4px rgba(0,0,0,0.2);
+}
+
+.prac-container button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: bold;
+  color: white;
+}
+
+.prac-container button:nth-child(2) {
+  background-color: #43a047;
+}
+
+.prac-container button:nth-child(3) {
+  background-color: #fb8c00;
+}
+
+.prac-container button:nth-child(4) {
+  background-color: #e53935;
+}
+
+.prac-container button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+body {
+  background-color: #FFF1D4; /* very light saffron */
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
